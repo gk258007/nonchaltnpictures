@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="50%" stop-color="#0c0a09" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+    
+    <linearGradient id="coldGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+
+    <filter id="noiseFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.07 0" />
+    </filter>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1200" fill="url(#bgGlow)" />
+  <rect width="800" height="1200" filter="url(#noiseFilter)" opacity="0.6" />
+
+  <rect x="25" y="25" width="750" height="1150" fill="none" stroke="#262626" stroke-width="1.5" />
+  <rect x="35" y="35" width="730" height="1130" fill="none" stroke="#171717" stroke-width="1" />
+
+  <g transform="translate(400, 100)" text-anchor="middle">
+    <text font-family="'Space Grotesk', -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="8" fill="#a3a3a3">
+      NONCHALANT PICTURES PRESENTS
+    </text>
+    <text y="24" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="11" font-weight="400" letter-spacing="4" fill="#737373">
+      PILOT PROJECT // NO RULES JUST ART
+    </text>
+  </g>
+
+  <g transform="translate(400, 220)" text-anchor="middle">
+    <path d="M-60,0 C-75,-25 -80,-55 -55,-80 C-45,-45 -45,-15 -60,0 Z" fill="#525252" opacity="0.6" />
+    <path d="M60,0 C75,-25 80,-55 55,-80 C45,-45 45,-15 60,0 Z" fill="#525252" opacity="0.6" />
+    <path d="M-50,20 C-80,0 -90,-25 -70,-50 C-60,-20 -55,-5 -50,20 Z" fill="#525252" opacity="0.5" />
+    <path d="M50,20 C80,0 90,-25 70,-50 C60,-20 55,-5 50,20 Z" fill="#525252" opacity="0.5" />
+    
+    <text y="-45" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#e5e5e5">
+      OFFICIAL PREMIERE ANNOUNCEMENT
+    </text>
+    <text y="-28" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="4" fill="#ffffff">
+      SABHA BLR
+    </text>
+    <text y="-12" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="10" font-weight="600" letter-spacing="2" fill="#a3a3a3">
+      SEPTEMBER 26, 2026 • 10:00 AM
+    </text>
+  </g>
+
+  <g transform="translate(400, 470)">
+    <circle cx="0" cy="0" r="140" fill="none" stroke="#27272a" stroke-width="1" stroke-dasharray="4 8" />
+    <circle cx="0" cy="0" r="110" fill="none" stroke="#3f3f46" stroke-width="1.5" />
+    <line x1="-120" y1="-120" x2="120" y2="120" stroke="#dc2626" stroke-width="2" stroke-opacity="0.8" />
+    
+    <text x="0" y="-70" font-family="monospace" font-size="11" letter-spacing="3" fill="#ef4444" text-anchor="middle">
+      [ IDEOLOGY // TRAUMA // CONTROL ]
+    </text>
+    
+    <circle cx="-35" cy="0" r="45" fill="none" stroke="#52525b" stroke-width="1" />
+    <circle cx="35" cy="0" r="45" fill="none" stroke="#71717a" stroke-width="1" />
+    
+    <text x="0" y="80" font-family="monospace" font-size="10" letter-spacing="2" fill="#71717a" text-anchor="middle">
+      COHABITATION DISRUPTION
+    </text>
+  </g>
+
+  <g transform="translate(400, 720)" text-anchor="middle">
+    <text font-family="'Space Grotesk', Georgia, serif" font-size="52" font-weight="900" letter-spacing="4" fill="url(#coldGrad)" filter="url(#glow)">
+      LoveIsColdMinus
+    </text>
+    <text y="36" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="13" font-weight="500" letter-spacing="6" fill="#a1a1aa">
+      COOKING. WILL SERVE SOON.
+    </text>
+  </g>
+
+  <g transform="translate(400, 810)" text-anchor="middle">
+    <text font-family="'Space Grotesk', -apple-system, sans-serif" font-size="13" font-style="italic" fill="#d4d4d8">
+      <tspan x="0" dy="0">"A long-term couple’s cohabitation is violently disrupted when they discover</tspan>
+      <tspan x="0" dy="22">their love is fatally undermined by irreconcilable ideological differences..."</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(400, 910)" text-anchor="middle">
+    <rect x="-260" y="-30" width="520" height="60" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text y="-8" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#ffffff">
+      PREMIERE SCREENING: SEPTEMBER 26, 2026 • 10:00 AM
+    </text>
+    <text y="14" font-family="monospace" font-size="11" letter-spacing="1" fill="#ef4444">
+      SABHA BLR • RSVP: TALLY.SO/R/KYELKZ • LETTERBOXD: BOXD.IT/YYDQ
+    </text>
+  </g>
+
+  <g transform="translate(400, 1020)" text-anchor="middle" opacity="0.65">
+    <text font-family="'Space Grotesk', monospace, sans-serif" font-size="9" letter-spacing="2" fill="#a1a1aa">
+      <tspan x="0" dy="0">A NONCHALANT PICTURES PRODUCTION • PILOT PROJECT NO. 01</tspan>
+      <tspan x="0" dy="16">PRODUCED &amp; DEVELOPED IN BENGALURU • SOUND &amp; PICTURE IN POST-PRODUCTION</tspan>
+      <tspan x="0" dy="16">ALL RIGHTS RESERVED • REAL ART ONLY • NO RULES JUST ART</tspan>
+    </text>
+    <text y="50" font-family="monospace" font-size="9" letter-spacing="3" fill="#71717a">
+      LOGLINE REGISTERED ON LETTERBOXD [BOXD.IT/YYDQ] • RSVP VIA TALLY [TALLY.SO/R/KYELKZ]
+    </text>
+  </g>
+
+  <path d="M45,45 L70,45 M45,45 L45,70" stroke="#525252" stroke-width="2" fill="none" />
+  <path d="M755,45 L730,45 M755,45 L755,70" stroke="#525252" stroke-width="2" fill="none" />
+  <path d="M45,1155 L70,1155 M45,1155 L45,1130" stroke="#525252" stroke-width="2" fill="none" />
+  <path d="M755,1155 L730,1155 M755,1155 L755,1130" stroke="#525252" stroke-width="2" fill="none" />
+</svg>

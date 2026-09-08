@@ -1,55 +1,141 @@
-@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&family=VT323&display=swap');
+@import "tailwindcss";
 
 @font-face {
   font-family: 'Clever';
   src: url('/clever-regular.otf') format('opentype');
+  font-display: swap;
+}
+
+:root {
+  --color-cinema-red: #ef4444;
+  --color-cinema-dark: #070707;
+  --color-cinema-card: #0e0e0e;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background-color: #000000;
-  color: #ffffff;
-  font-family: 'VT323', monospace;
+  background-color: #050505;
+  color: #f4f4f5;
+  font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
   margin: 0;
-  padding: 2rem;
-}
-
-main {
-  text-align: center;
-}
-
-p {
-  font-size: 1.5rem;
-  line-height: 1.5;
-  text-transform: uppercase;
+  padding: 0;
+  overflow-x: hidden;
 }
 
 .clever-font {
   font-family: 'Clever', sans-serif;
-  font-size: 2rem; /* Adjusted for better visibility */
 }
 
-footer {
-  margin-top: 2rem;
-  font-size: 1rem;
-  color: #888888;
+.cinema-font {
+  font-family: 'Cinzel', Georgia, serif;
 }
 
-/* For mobile devices */
+.vt323-font {
+  font-family: 'VT323', monospace;
+}
+
+/* Ambient glow & cinema effects */
+.film-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.cinema-card {
+  background: linear-gradient(180deg, rgba(24, 24, 27, 0.7) 0%, rgba(9, 9, 11, 0.9) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.8);
+}
+
+.cinema-card:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.red-glow {
+  text-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+}
+
+.white-glow {
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+}
+
+/* Custom Styled RSVP Form Elements */
+.rsvp-card {
+  background-color: #0a0a0a;
+  border: 2px solid #262626;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.rsvp-label {
+  display: block;
+  font-family: 'VT323', monospace;
+  font-size: 1.35rem;
+  letter-spacing: 0.1em;
+  color: #e5e5e5;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.rsvp-input {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #141414;
+  border: 2px solid #333333;
+  border-radius: 8px;
+  padding: 14px 18px;
+  color: #ffffff;
+  font-family: 'VT323', monospace;
+  font-size: 1.4rem;
+  letter-spacing: 0.05em;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.rsvp-input:focus {
+  border-color: #ffffff;
+  background-color: #1c1c1c;
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.25);
+}
+
+.rsvp-input::placeholder {
+  color: #666666;
+}
+
+.rsvp-button {
+  width: 100%;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: 'Clever', sans-serif;
+  font-size: 1.5rem;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: all 0.2s ease;
+  margin-top: 1rem;
+}
+
+.rsvp-button:hover {
+  background-color: #d4d4d4;
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.2);
+}
+
+.rsvp-button:disabled {
+  background-color: #333333;
+  color: #777777;
+  cursor: not-allowed;
+}
+
 @media (max-width: 600px) {
   body {
-    padding: 1rem;
-  }
-
-  p {
-    font-size: 1rem;
-  }
-  
-  img {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .clever-font {
-    font-size: 1.5rem; /* Adjusted for mobile */
+    padding: 0.75rem;
   }
 }
