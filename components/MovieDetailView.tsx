@@ -38,7 +38,7 @@ export const MOVIE_CONFIG = {
     { name: "Oshon", role: "Writer" },
     { name: "Ravi munimara", role: "Editor" },
     { name: "Samrat", role: "Cinematography" },
-    { name: "Poonachandra K", role: "Music and Sound" },
+    { name: "Poornachandra K", role: "Music and Sound" },
     { name: "Suraj B", role: "Color Grading" },
     { name: "Shravan rai", role: "Assistant Director" },
     { name: "Oshon", role: "Assistant Director" },
